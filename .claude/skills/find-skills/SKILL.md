@@ -5,6 +5,12 @@ description: Helps users discover and install agent skills when they ask questio
 
 # Find Skills
 
+> **Note for Claude Code cloud sessions:** the `skills` CLI ignores the container's
+> HTTPS proxy unless Node is told to use it. Prefix every `npx skills` command with
+> `NODE_USE_ENV_PROXY=1`, e.g. `NODE_USE_ENV_PROXY=1 npx skills find sql`.
+> Without it, `find` silently prints "No skills found" instead of an error, so an
+> empty result is not trustworthy.
+
 This skill helps you discover and install skills from the open agent skills ecosystem.
 
 ## When to Use This Skill
